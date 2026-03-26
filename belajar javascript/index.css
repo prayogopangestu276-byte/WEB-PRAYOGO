@@ -1,0 +1,214 @@
+body {
+    
+    font-family: 'Courier New', Courier, monospace;
+    background-image: url('gojo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+
+nav {
+    background-color: rgba(255, 255, 255, 0.123);
+    width: 450px;
+    border-radius: 20px;
+    height: 50px;
+    
+    
+    box-shadow: -2px 0px 9px 4px rgba(255,255,255,0.75);
+-webkit-box-shadow: -2px 0px 9px 4px rgba(255,255,255,0.75);
+-moz-box-shadow: -2px 0px 9px 4px rgba(255,255,255,0.75);
+    
+    
+    
+}
+
+nav :hover {
+    background-color: rgba(163, 163, 219, 0.089);
+    border-radius: 20px;
+    
+    height: 50px;
+}
+
+ul {
+    display: flex;
+
+}
+
+li {
+    list-style: none;
+    padding: 20px;
+    
+    
+}
+
+a {
+    text-decoration: none;
+    color: rgb(240, 243, 247);
+    
+    font-size: 20px;
+    
+
+}
+
+.porto {
+    color: rgb(245, 245, 245);
+    position: relative;
+    float: right;
+    right: 40px;
+    top : -45px;
+    font-size: 25px;
+}
+
+
+.content {
+    color: aliceblue;
+    font-style: italic;
+    margin: 30px;
+    padding: 20px;
+    animation: tracking-in-contract-bck 2s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
+    
+}
+
+@keyframes tracking-in-contract-bck {
+  0% {
+    letter-spacing: 1em;
+    transform: translateZ(400px);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateZ(0);
+    opacity: 1;
+  }
+}
+
+h4 ,p{
+    margin: 5px;
+}
+
+h4 {
+    font-size: 20px;
+}
+
+
+    
+
+
+
+.img {
+    border-radius: 10%;
+    height: 200px;
+    width: 300px;
+    right: 30px;
+    position: relative;
+    float:right;
+    top: -330px;
+    box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-webkit-box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-moz-box-shadow: 1px 2px 16px 2px rgba(111,18,230,0.75);
+    
+}
+
+
+
+.sql {
+    height: 150px;
+    width: 300px;
+    left: 268px;
+    position: relative;
+    float: right;
+    top: -120px;
+    border-radius: 10%;
+    box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-webkit-box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-moz-box-shadow: 1px 2px 16px 2px rgba(111,18,230,0.75);
+}
+
+.perkenalan {
+    background-color: rgba(217, 217, 231, 0.171);
+    color: rgb(204, 195, 195);
+    width: 400px;
+    height: 200px;
+    padding: 5px;
+    position: relative;
+    left: 30px;
+    border-radius: 20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    box-shadow: -2px 0px 9px 4px rgba(255,255,255,0.75);
+-webkit-box-shadow: -2px 0px 9px 4px rgba(255,255,255,0.75);
+-moz-box-shadow: -2px 0px 9px 4px rgba(255,255,255,0.75);
+animation: focus-in-expand 0.8s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+
+}
+
+@keyframes focus-in-expand {
+  0% {
+    letter-spacing: -0.5em;
+    filter: blur(12px);
+    opacity: 0;
+  }
+  100% {
+    filter: blur(0px);
+    opacity: 1;
+  }
+}
+
+
+.ubr {
+    font-size: 30px;
+    font-family:'Courier New', Courier, monospace, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color: orange;
+}
+
+
+.logo_bawah {
+   
+    position: relative;
+    top: -100px;
+    float: right;
+    left: 270px;
+    border-radius: 10%;
+
+}
+
+.xam {
+
+    height: 110px;
+    width: 150px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10%;
+    box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-webkit-box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-moz-box-shadow: 1px 2px 16px 2px rgba(111,18,230,0.75);
+
+}
+
+.canva {
+    height: 110px;
+    width: 150px;
+    border-radius: 10%;
+    box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-webkit-box-shadow: 1px 2px 16px 2px rgba(255, 255, 255, 0.75);
+-moz-box-shadow: 1px 2px 16px 2px rgba(111,18,230,0.75);
+
+}
+
+.li2 {
+    list-style-type: disc;
+    color: aliceblue;
+    line-height: 0%;
+}
+
+.ul2 {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+}
+
+
+
